@@ -1,25 +1,24 @@
-# TelecomVision AI — Day 1 Starter
+# TelecomVision AI
 
-This starter builds the machine-learning foundation for TelecomVision AI.
+A Windows desktop prototype that monitors telecom network KPIs and uses machine learning to flag failure risk and unusual readings.
 
-## Setup
-Open this folder in VS Code. In the VS Code terminal, activate your existing environment if needed:
-```powershell
-.\.venv\Scripts\Activate.ps1
+## Features
+- Company login with user roles and audit log
+- CSV/Excel import and manual KPI entry
+- Live monitoring with alerts (simulator or REST API)
+- Failure risk prediction (Random Forest)
+- Anomaly detection (Isolation Forest)
+- Forecasting, signal coverage and report export
+
+## Run
 ```
-Install requirements:
-```powershell
-python -m pip install -r requirements.txt
-```
-Run the project:
-```powershell
-python main.py
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe run_app.py
 ```
 
-## Notes
-The generated dataset is synthetic (simulated). Metrics demonstrate the ML workflow only; they do not prove real-world telecom prediction accuracy. CSV/Excel upload is batch input, not live network monitoring.
+## Limitations
+The data is simulated. In a single test split the model caught 59% of failures with 23% precision, so it is not suitable for real network decisions.
 
-## Desktop app
-```powershell
-python run_app.py
-```
+## Credits
+Forecasting and coverage ideas were inspired by [bitarah/telecom-network-monitor](https://github.com/bitarah/telecom-network-monitor).
