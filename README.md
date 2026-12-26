@@ -1,5 +1,3 @@
-## Screenshots
-
 # TelecomVision AI
 
 A Windows desktop prototype that monitors telecom network KPIs and uses machine learning to flag failure risk and unusual readings.
@@ -12,18 +10,21 @@ A Windows desktop prototype that monitors telecom network KPIs and uses machine 
 - Anomaly detection (Isolation Forest)
 - Forecasting, signal coverage and report export
 
-## Run
-```
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe run_app.py
-```
+## Download and run (Windows)
+1. Download the `.exe` from [Releases](https://github.com/yashwaghmare751-netizen/TelecomVision-AI/releases/latest).
+2. Put it in its own folder, such as `Desktop\TelecomVision`.
+3. Double-click it and wait up to 30 seconds.
+4. Click **Register new company** to create your account.
+
+Windows may warn you because the app is unsigned. Run it only if you downloaded it from this page and trust it.
 
 ## Limitations
 The data is simulated. In a single test split the model caught 59% of failures with 23% precision, so it is not suitable for real network decisions.
 
 ## Credits
 Forecasting and coverage ideas were inspired by [bitarah/telecom-network-monitor](https://github.com/bitarah/telecom-network-monitor).
+
+## Screenshots
 
 ### Sign in
 ![Sign in](screenshots/sign-in.png)
