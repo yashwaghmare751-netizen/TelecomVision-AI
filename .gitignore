@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+models/*.joblib
+reports/*.csv
+
+telecomvision.db
+
+.venv/
+build/
+dist/
+*.spec
+*.joblib
+*.db
+google_client.json
+__pycache__/
